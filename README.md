@@ -1,60 +1,70 @@
-<h1 align="center">👋 Hi, I'm Abdullah Shadly</h1>
-
+<!-- Header banner: animated gradient background -->
 <p align="center">
-  Software Engineering student at the Faculty of Computers & Information 💻<br>
-  I love building things with code and learning something new every day.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Abdullah%20Shadly&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineering%20Student&descSize=20&descAlignY=58" width="100%" />
 </p>
 
----
-
-## 🛠️ Skills
-
+<!-- Animated typing text -->
 <p align="center">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Hello+World!+%F0%9F%91%8B;I+write+C%2B%2B+and+Python;I+build+pages+with+HTML+%26+CSS;Always+learning%2C+always+building+%F0%9F%9A%80" />
 </p>
 
-| Language | Level | What I did with it |
-|----------|-------|--------------------|
-| **C++**    | ✅ Completed | Problem solving, OOP, data structures |
-| **HTML**   | ✅ Completed | Building structured web pages |
-| **CSS**    | ✅ Completed | Styling, layouts, responsive design |
-| **Python** | ✅ Completed | Scripts, data analysis, machine learning basics |
+<br>
 
----
+## ⚡ About Me
 
-## 📂 Projects
+> 🎓 Student at the Faculty of Computers & Information — Software Engineering
+> 💡 I enjoy solving problems and turning ideas into working projects
+> 🌱 Currently deepening my knowledge in Data Structures, Algorithms and Full-Stack
 
-| Project | Language | Description |
-|---------|----------|-------------|
-| [Project 1](https://github.com/USERNAME/project-1) | C++ | Write a short description here |
-| [Project 2](https://github.com/USERNAME/project-2) | HTML / CSS | Write a short description here |
-| [Project 3](https://github.com/USERNAME/project-3) | Python | Write a short description here |
+<br>
 
----
+## 🛠️ Tech Stack
 
-## 📚 Currently Learning
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,html,css,py&theme=dark" />
+</p>
 
-- Data Structures & Algorithms
-- Full-Stack Web Development
-- Machine Learning
+<p align="center">
+  <img src="https://img.shields.io/badge/C++-Completed-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML-Completed-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-Completed-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-Completed-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
----
+<br>
+
+## 🚀 Featured Projects
+
+| Project | Stack | Description |
+|---------|-------|-------------|
+| [Project 1](https://github.com/USERNAME/project-1) | C++ | Short description here |
+| [Project 2](https://github.com/USERNAME/project-2) | HTML · CSS | Short description here |
+| [Project 3](https://github.com/USERNAME/project-3) | Python | Short description here |
+
+<br>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=radical" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=radical" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 </p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight&hide_border=true" />
+</p>
 
-## 📫 Contact
+<br>
 
-- GitHub: [@USERNAME](https://github.com/USERNAME)
-- LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
-- Email: your.email@example.com
+## 📫 Let's Connect
 
+<p align="center">
+  <a href="https://linkedin.com/in/your-profile"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+<!-- Footer banner: animated gradient background -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer" width="100%" />
+</p>
